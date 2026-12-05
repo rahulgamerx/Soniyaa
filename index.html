@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#180b18" />
+  <meta name="description" content="Soniyaa ke naam ek chhoti si pyaari website." />
+  <title>For Soniyaa ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main>
+    <nav class="nav">
+      <a class="brand" href="#">S <span>♥</span></a>
+      <span class="nav-note">A little page, just for you</span>
+    </nav>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="sparkle">✦</span> MADE WITH A LITTLE EXTRA LOVE <span class="sparkle">✦</span></div>
+      <h1>For You,<br><em>Soniyaa</em></h1>
+      <p class="intro">Kuch log zindagi mein aate hain aur bina kuch kahe<br class="desktop"> har din ko thoda aur khoobsurat bana dete hain.</p>
+
+      <div class="heart-wrap" aria-label="A glowing heart with Soniyaa's name">
+        <div class="heart-glow"></div>
+        <svg class="heart" viewBox="0 0 220 205" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="heartFill" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ff9bb8"/>
+              <stop offset="55%" stop-color="#ff4f86"/>
+              <stop offset="100%" stop-color="#d91f68"/>
+            </linearGradient>
+            <filter id="heartShadow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="7" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <path d="M110 190 C94 174 17 119 17 62 C17 8 85 -5 110 42 C135 -5 203 8 203 62 C203 119 126 174 110 190Z"
+                fill="url(#heartFill)" filter="url(#heartShadow)"/>
+        </svg>
+        <div class="heart-name">Soniyaa</div>
+        <div class="heart-caption">you make ordinary moments special</div>
+      </div>
+
+      <a class="scroll-link" href="#words">SCROLL A LITTLE <span>↓</span></a>
+    </section>
+
+    <section class="words section" id="words">
+      <div class="section-label">01 / A FEW WORDS</div>
+      <h2>Tumhare naam…</h2>
+      <article class="poem-card">
+        <div class="quote-mark">“</div>
+        <p class="poem">Teri muskurahat mein ek alag si baat hai,<br>
+          jaise baarish ke baad khushboo wali raat hai.<br>
+          Lafzon mein kaise likhun teri tareef Soniyaa,<br>
+          tu saamne ho toh har pal khaas hai.</p>
+        <div class="card-bottom">— just a little thought for you</div>
+      </article>
+      <div class="line-grid">
+        <div class="little-card"><span>✧</span><p> tumhari hasi ka koi comparison nahi… bas sunte hi mood achha ho jaata hai.</p></div>
+        <div class="little-card"><span>♡</span><p> Kuch naam sirf naam nahi hote, unhe dekhkar chehre par smile aa jaati hai.</p></div>
+        <div class="little-card"><span>✦</span><p> Soniyaa, tum jaisi ho waise hi special ho. Kabhi khud ko kam mat samajhna.</p></div>
+      </div>
+    </section>
+
+    <section class="note-section section">
+      <div class="section-label">02 / A SMALL NOTE</div>
+      <div class="note-box">
+        <div class="note-icon">♡</div>
+        <h2>Ek chhoti si baat</h2>
+        <p>Har khoobsurat cheez ko kisi khaas wajah ki zaroorat nahi hoti. Kabhi-kabhi kisi ka hona hi kaafi hota hai. Bas aise hi hamesha muskurati rehna, Soniyaa. ❤️</p>
+        <div class="signature">With warm wishes <span>♥</span></div>
+      </div>
+    </section>
+
+    <section class="ending">
+      <div class="tiny-heart">♥</div>
+      <h2>Keep smiling, Soniyaa.</h2>
+      <p>Duniya ko tumhari smile ki zaroorat hai ✨</p>
+      <button id="surpriseBtn" class="surprise-btn">Tap for a little surprise <span>♡</span></button>
+      <p id="surpriseMessage" class="surprise-message" aria-live="polite"></p>
+    </section>
+
+    <footer>MADE WITH <span>♥</span> · A LITTLE CORNER FOR SONIYAA</footer>
+  </main>
+  <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>

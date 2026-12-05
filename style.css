@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+:root{--bg:#180b18;--pink:#ff6f9e;--soft:#f8dce7;--muted:#c8aebc;--line:rgba(255,190,213,.16)}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#3b1730 0%,#1d0d1e 42%,#120912 100%);color:#fff4f7;font-family:"DM Sans",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E")}
+.ambient{position:absolute;width:360px;height:360px;border-radius:50%;filter:blur(100px);opacity:.18;pointer-events:none}.ambient-one{background:#f23d80;top:180px;left:-180px}.ambient-two{background:#8e3bd4;top:700px;right:-200px}
+main{max-width:1100px;margin:auto;padding:0 28px;position:relative}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font:800 25px "Playfair Display",serif;color:white;text-decoration:none}.brand span{color:var(--pink);font-size:19px}
+.nav-note{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#bda4b2}
+.hero{text-align:center;padding:86px 0 70px;min-height:720px}
+.eyebrow,.section-label{font-size:10px;letter-spacing:3px;color:#f6a6c1;font-weight:700}
+.sparkle{padding:0 9px;color:#ffd4e2}
+h1,h2{font-family:"Playfair Display",serif}
+h1{font-size:clamp(58px,10vw,108px);line-height:.95;margin:25px 0 20px;letter-spacing:-3px}
+h1 em{font-weight:600;color:#ff8fb1;text-shadow:0 0 35px #f44b8770}
+.intro{color:#d6bdc9;line-height:1.9;font-size:15px}
+.heart-wrap{width:280px;height:265px;margin:48px auto 26px;position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.heart{position:absolute;width:250px;overflow:visible;animation:beat 2.1s ease-in-out infinite}
+.heart-glow{position:absolute;width:180px;height:150px;border-radius:50%;background:#ff367f;filter:blur(65px);opacity:.45}
+.heart-name{position:relative;margin-top:-8px;font:700 31px "Playfair Display",serif;text-shadow:0 2px 12px #9c174c}
+.heart-caption{position:relative;font-size:8px;letter-spacing:1.2px;text-transform:uppercase;margin-top:7px;color:#ffe2eb}
+@keyframes beat{0%,100%{transform:scale(1)}8%{transform:scale(1.045)}16%{transform:scale(1)}24%{transform:scale(1.025)}32%{transform:scale(1)}}
+.scroll-link{display:inline-block;color:#bda5b3;text-decoration:none;font-size:9px;letter-spacing:3px;margin-top:10px}.scroll-link span{color:#ff8fb1;font-size:17px;margin-left:9px}
+.section{padding:85px 0}
+.section-label{margin-bottom:18px}
+.words h2,.note-box h2{font-size:clamp(36px,5vw,53px);margin:0 0 35px}
+.poem-card{max-width:720px;margin:0 auto 24px;padding:48px 30px 28px;text-align:center;border:1px solid rgba(255,160,192,.23);border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.07),rgba(255,255,255,.025));box-shadow:0 20px 80px #0003;position:relative}
+.quote-mark{font:80px Georgia;color:#ff83a9;line-height:.6;opacity:.8}
+.poem{font:20px/2 "Playfair Display",serif;color:#ffe8ef}
+.card-bottom{font-size:10px;letter-spacing:1.4px;color:#bd9eaf;margin-top:25px}
+.line-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.little-card{padding:23px 20px;border:1px solid var(--line);border-radius:16px;background:#ffffff08;color:#d9c3ce;line-height:1.8;font-size:13px}
+.little-card span{font-size:24px;color:#ff8fb1}.little-card p{margin:12px 0 0}
+.note-section{padding-top:35px}
+.note-box{max-width:740px;margin:auto;text-align:center;padding:55px 45px;border-radius:24px;background:linear-gradient(145deg,#55213eaa,#29132cbb);border:1px solid #ff9cbd38;box-shadow:0 20px 70px #0004}
+.note-icon{font-size:33px;color:#ff91b3;margin-bottom:15px}.note-box h2{margin-bottom:18px}
+.note-box p{max-width:570px;margin:auto;color:#e2cbd5;font:17px/2 "Playfair Display",serif}
+.signature{margin-top:30px;color:#d4aabd;font-size:12px;letter-spacing:1px}.signature span{color:#ff75a0}
+.ending{text-align:center;padding:90px 0 75px}.tiny-heart{font-size:28px;color:#ff80a8;animation:beat 2s infinite}
+.ending h2{font-size:clamp(32px,5vw,48px);margin:17px 0 10px}.ending p{color:#cbb4c1}
+.surprise-btn{margin-top:22px;border:1px solid #ff8fb1;background:#ff78a0;color:#2b1020;border-radius:99px;padding:14px 23px;font:700 12px "DM Sans";cursor:pointer;box-shadow:0 8px 30px #ff5b8c33;transition:.2s}
+.surprise-btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px #ff5b8c66}.surprise-btn span{font-size:17px;margin-left:8px}
+.surprise-message{min-height:28px!important;color:#ffb5cb!important;font:italic 17px "Playfair Display",serif!important;margin-top:20px!important}
+footer{text-align:center;border-top:1px solid var(--line);padding:26px 0 30px;color:#9d8292;font-size:9px;letter-spacing:2px}footer span{color:#ff75a0}
+.hearts-layer{position:fixed;inset:0;pointer-events:none;overflow:hidden}.float-heart{position:absolute;bottom:-30px;color:#ff80aa;animation:floatUp 4s linear forwards;text-shadow:0 0 15px #ff6e9e}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:650px){main{padding:0 19px}.nav{height:68px}.nav-note{font-size:8px;letter-spacing:1px}.hero{padding-top:72px;min-height:680px}h1{letter-spacing:-2px}.intro{font-size:13px}.heart-wrap{transform:scale(.9);margin:35px auto 18px}.section{padding:65px 0}.line-grid{grid-template-columns:1fr}.poem-card{padding:38px 18px 25px}.poem{font-size:17px}.note-box{padding:42px 23px}.note-box p{font-size:15px}.desktop{display:none}}
